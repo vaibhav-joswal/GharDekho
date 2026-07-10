@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>GharDhundo Reel Preview</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:#0f0f0f;color:white;font-family:Inter,system-ui;display:grid;place-items:center;min-height:100vh;padding:20px}
+.phone{width:min(360px,92vw);height:640px;background:black;border-radius:28px;overflow:hidden;position:relative;border:6px solid #222;box-shadow:0 30px 80px rgba(0,0,0,.6)}
+.slide{position:absolute;inset:0;opacity:0;transition:opacity .6s ease}
+.slide.active{opacity:1}
+.slide img{width:100%;height:100%;object-fit:cover}
+.vignette{position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.1) 0%, rgba(0,0,0,.05) 50%, rgba(0,0,0,.75) 100%)}
+.caption{position:absolute;left:12px;right:12px;bottom:88px;z-index:2}
+.badge{display:inline-flex;padding:5px 10px;border-radius:999px;background:#E8750A;color:white;font-weight:800;font-size:11px;letter-spacing:.06em;margin-bottom:8px}
+.h1{font-family:Playfair Display,serif;font-size:28px;line-height:.95;font-weight:800;text-shadow:0 4px 14px rgba(0,0,0,.6)}
+.h1 em{color:#FFC27A;font-style:normal}
+.sub{font-size:13px;opacity:.9;margin-top:8px;line-height:1.4}
+.progress{position:absolute;top:8px;left:8px;right:8px;display:flex;gap:4px;z-index:3}
+.progress div{flex:1;height:3px;background:rgba(255,255,255,.35);border-radius:999px;overflow:hidden}
+.progress div span{display:block;height:100%;background:white;width:0%;transition:width .2s linear}
+.topbar{position:absolute;top:22px;left:12px;right:12px;z-index:3;display:flex;justify-content:space-between;align-items:center;font-size:12px;font-weight:700}
+.logo{background:rgba(255,255,255,.92);color:#1C1C1E;padding:5px 10px;border-radius:999px;display:flex;gap:6px;align-items:center}
+.cta{position:absolute;bottom:12px;left:12px;right:12px;z-index:3;display:flex;gap:8px}
+.cta a,.cta button{flex:1;padding:11px;border-radius:999px;border:0;font-weight:800;font-size:13px;text-align:center;text-decoration:none}
+.primary{background:#25D366;color:white}
+.secondary{background:white;color:#1C1C1E}
+.hint{margin-top:18px;text-align:center;color:rgba(255,255,255,.6);font-size:12px;max-width:360px;line-height:1.5}
+</style>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@600;800&family=Playfair+Display:wght@800&display=swap" rel="stylesheet">
+</head>
+<body>
+<div>
+<div class="phone" id="phone">
+  <div class="progress" id="prog"></div>
+  <div class="topbar"><div class="logo"><span style="width:22px;height:22px;background:#1C1C1E;color:white;display:grid;place-items:center;border-radius:6px;font-family:Playfair Display">घ</span> GharDhundo</div><div style="background:rgba(0,0,0,.5);padding:4px 8px;border-radius:999px;backdrop-filter:blur(6px)">RERA A-IND-2025-1847 ✓</div></div>
+
+  <div class="slide active" data-dur="5000"><img src="reel-scene-1.jpg"><div class="vignette"></div><div class="caption"><div class="badge">VIJAY NAGAR • LIVE</div><div class="h1">Indore me ghar dhundhna? 😰 <em>Ab headache nahi!</em></div><div class="sub">2BHK flat from ₹12k — real photos, real location</div></div></div>
+  <div class="slide" data-dur="5000"><img src="reel-scene-2.jpg"><div class="vignette"></div><div class="caption"><div class="badge">BHAWARKUAN • STUDENT SAFE</div><div class="h1">DAVV ki tension khatam, <em>PG mil gaya!</em></div><div class="sub">Girls-only • Food included • ₹6500 se start</div></div></div>
+  <div class="slide" data-dur="6000"><img src="reel-scene-3.jpg"><div class="vignette"></div><div class="caption"><div class="badge">NIPANIA • BUNGALOW</div><div class="h1">Joint family ke liye <em>4BHK bungalow</em></div><div class="sub">Pool view • Vastu • Direct owner</div></div></div>
+  <div class="slide" data-dur="7000"><img src="reel-scene-4.jpg"><div class="vignette"></div><div class="caption"><div class="badge">REAL MAP • OSM + GOOGLE</div><div class="h1">Map pe dekho, <em>compare karo</em></div><div class="sub">500+ verified • Clustered pins • Google Maps link</div></div></div>
+  <div class="slide" data-dur="5000"><img src="reel-scene-5.jpg"><div class="vignette"></div><div class="caption"><div class="badge">TREASURE ISLAND • MG ROAD</div><div class="h1">Indori broker hai, <em>portal nahi!</em></div><div class="sub">10+ years only Indore • Zero hidden charges</div></div></div>
+  <div class="slide" data-dur="8000"><img src="reel-scene-6.jpg"><div class="vignette"></div><div class="caption"><div class="badge">UPI TOKEN • BLOCK NOW</div><div class="h1">UPI se token → <em>Ghar lock 🔒</em></div><div class="sub">₹1k visit • ₹2k 24h block • Screenshot bhejo WA pe</div></div></div>
+
+  <div class="cta"><a class="primary" href="https://wa.me/919876543210" target="_blank">WhatsApp Now</a><a class="secondary" href="index.html" target="_blank">See 500+ Homes</a></div>
+</div>
+<div class="hint">
+  <audio id="vo" src="reel-voiceover.mp3" controls style="width:100%;margin-bottom:10px;border-radius:12px"></audio>
+  Click Play → auto slideshow syncs to voiceover • Screen-record this frame for Reel • Poster: <a href="reel-poster.jpg" target="_blank" style="color:#FFC27A">reel-poster.jpg</a><br>
+  Script: reel-script.md • Voiceover: reel-voiceover.mp3 • All 9:16 vertical, ready for Instagram
+</div>
+</div>
+
+<script>
+const slides=[...document.querySelectorAll('.slide')];
+const prog=document.getElementById('prog');
+prog.innerHTML = slides.map(()=>'<div><span></span></div>').join('');
+const bars=[...prog.querySelectorAll('span')];
+let idx=0, timer=null, start=0, dur=0;
+
+function show(n){
+  slides.forEach((s,i)=>s.classList.toggle('active', i===n));
+  idx=n;
+  const d = parseInt(slides[n].dataset.dur);
+  dur=d;
+  start=Date.now();
+  bars.forEach((b,i)=>{
+    if(i<n) b.style.width='100%';
+    else if(i===n) b.style.width='0%';
+    else b.style.width='0%';
+  });
+  clearInterval(timer);
+  timer=setInterval(()=>{
+    const el = bars[idx];
+    const pct = Math.min(100, ((Date.now()-start)/dur)*100);
+    el.style.width=pct+'%';
+    if(pct>=100){
+      clearInterval(timer);
+      next();
+    }
+  },50);
+}
+function next(){ show((idx+1)%slides.length); }
+function prev(){ show((idx-1+slides.length)%slides.length); }
+
+slides.forEach(s=>s.addEventListener('click', next));
+document.getElementById('vo').addEventListener('play', ()=>show(0));
+show(0);
+</script>
+</body>
+</html>
